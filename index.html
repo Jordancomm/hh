@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.3.1/css/all.css">
 
 <style>
+/* root */
 
 html {
   height: 100%;
@@ -33,6 +34,7 @@ ul {
   padding: 0;
 }
 
+/* HEADER */
 
 header {
 /*  width: calc(100% - 300px);*/
@@ -70,135 +72,130 @@ header ul li {
   border-radius: 8px;
   background: #f9f0df;
 }
+
+/* MAIN */
+
 main {
   max-width: 1120px;
   margin: 0 auto;
   padding-bottom: 15px;
 }
 
+/* case-profile */
 
-section:nth-child(1) {
+section.case-profile {
   display: flex;
   gap: 25px;
   margin-top: 15px;
 }
-.sidebar {
-  flex: 2;
-  height: 300px;
+	.sidebar {
+	  flex: 2;
+	  height: 300px;
+	}
+		section.case-profile .photo {
+		  width: 100%;
+		  height: 300px;
+		  background: #f6e6cf;
+		  border-radius: 30px;
+		  box-shadow: 0 0 0 1px #c89462;
+		  display: flex;
+		  align-items: center;
+		}
+			section.case-profile .photo img {
+			  margin: 0 auto;
+			  display: block;
+			  height: calc(100% - 30px);
+			  border-radius: 12px;
+			}
+	.article {
+	  flex: 5;
+	  border-radius: 30px;
+	  background: #fcf7ed;
+	}
 
-}
-.section {
-  flex: 5;
-  background: white;
-  border-radius: 30px;
-
-  background: #fcf7ed;
-}
-.widgets {
-  width: 100%;
-  height: 300px;
-  background: #f6e6cf;
-  border-radius: 30px;
-  box-shadow: 0 0 0 1px #c89462;
-
-  display: flex;
-  align-items: center;
-}
-.widgets img {
-  margin: 0 auto;
-  display: block;
-  height: calc(100% - 30px);
-  border-radius: 12px;
-}
-
-
-.section-name {
-  color: #c89462;
-  font-size: 25px;
-  font-weight: bold;
-  margin-left: 25px;
-  height: 50px;
-  line-height: 50px;
-}
-.section-contacts {
-  background: #f6e6cf;
-  width: calc(100% - 30px);
-  height: 75px;
-  border-radius: 12px;
-  margin: 0 auto;
-}
-
-
-.section-vacancy {
-  display: flex;
-  gap: 15px;
-  width: calc(100% - 30px);
-  margin: 0 auto;
-}
-.section-vacancy > div {
-  flex: 1;
-  height: 50px;
-  margin-top: 15px;
-  margin-bottom: 15px;
-  line-height: 50px;
-  padding-left: 15px;
-  box-sizing: border-box;
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-
-  background: #f9f0df;
-}
-.section-vacancy span {
-  width: calc(50% - 15px);
-  display: inline-block;
-}
-.separator {
-  display: inline;
-  margin-right: 15px;
-  border-right: 1px solid #c89462;
-  padding: 7px 0;
-}
+		section.case-profile .name {
+		  color: #c89462;
+		  font-size: 25px;
+		  font-weight: bold;
+		  margin-left: 25px;
+		  height: 50px;
+		  line-height: 50px;
+		}
+		section.case-profile .status {
+		  margin-left: 25px;
+		  font-style: italic;
+		  color: #c89462;
+		  font-weight: bold;
+		}
+		section.case-profile .contacts {
+		  background: #f6e6cf;
+		  width: calc(100% - 30px);
+		  height: 75px;
+		  border-radius: 12px;
+		  margin: 0 auto;
+		}
+		section.case-profile .data, section.case-profile .vacancy {
+		  display: flex;
+		  gap: 15px;
+		  width: calc(100% - 30px);
+		  margin: 0 auto;
+		}
+			section.case-profile .data > div, section.case-profile .vacancy > div {
+			  flex: 1;
+			  height: 50px;
+			  margin-top: 15px;
+			  margin-bottom: 15px;
+			  line-height: 50px;
+			  padding-left: 15px;
+			  box-sizing: border-box;
+			  box-shadow: 0 0 0 1px #c89462;
+			  border-radius: 12px;
+			  color: #c89462;
+			  font-weight: bold;
+			  background: #f9f0df;
+			}
+				section.case-profile .data > div > span, section.case-profile .vacancy > div > span {
+				  width: calc(50% - 15px);
+				  display: inline-block;
+				}
+				section.case-profile .separator {
+				  display: inline;
+				  margin-right: 15px;
+				  border-right: 1px solid #c89462;
+				  padding: 7px 0;
+				}
 
 
 
-.section-contacts {
-  display: flex;
-/*  justify-content: space-around;*/
-  align-items: center;
+		section.case-profile .contacts {
+		  display: flex;
+		/*  justify-content: space-around;*/
+		  align-items: center;
+		  box-sizing: border-box;
+		  padding: 0 15px;
+		  gap: 15px;
+		}
+		section.case-profile .contacts > div {
+		  text-align: center;
+		  color: #c89462;
+		  font-weight: bold;
+		  flex: 1;
+		
+		  height: calc(100% - 20px);
+		  display: flex;
+		  justify-content: center;
+		  align-items: center;
+		  border-radius: 12px;
+		  background: white;
+		  background: #f9f0df;
+		}
+			section.case-profile .contacts > div > div > i {
+			  font-size: 20px !important;
+			}
 
-  box-sizing: border-box;
-  padding: 0 15px;
-  gap: 15px;
-}
-.section-contacts > div {
-  text-align: center;
-  color: #c89462;
-  font-weight: bold;
-  flex: 1;
+/* case-resume */
 
-  height: calc(100% - 20px);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 12px;
-  background: white;
-  background: #f9f0df;
-}
-.section-contacts > div > div > i {
-  font-size: 20px !important;
-}
-.section-status {
-/*  margin-bottom: 15px;*/
-  margin-left: 25px;
-  font-style: italic;
-  color: #c89462;
-  font-weight: bold;
-}
-
-
-.section-resume {
+section.case-resume {
   width: 100%;
   height: 300px;
   background: #f6e6cf;
@@ -206,149 +203,151 @@ section:nth-child(1) {
   box-shadow: 0 0 0 1px #c89462;
   margin-top: 15px;
 }
-.section-resume .title {
-  height: 50px;
-  font-size: 20px;
-  color: #c89462;
-  font-weight: bold;
-  margin-left: 25px;
-  line-height: 50px;
-}
-.section-resume .profession {
-  color: #cfa274;
-  font-weight: bold;
-  margin-left: 25px;
-  margin-bottom: 15px;
+	section.case-resume .title {
+	  height: 50px;
+	  font-size: 20px;
+	  color: #c89462;
+	  font-weight: bold;
+	  margin-left: 25px;
+	  line-height: 50px;
+	}
+	section.case-resume .profession {
+	  color: #cfa274;
+	  font-weight: bold;
+	  margin-left: 25px;
+	  margin-bottom: 15px;
+	/*  text-shadow: -1px 1px 0 white;*/
+	}
+	section.case-resume .employment {
+	  box-shadow: 0 0 0 1px #c89462;
+	  border-radius: 12px;
+	  color: #c89462;
+	  font-weight: bold;
+	  background: #f9f0df;
+	  display: inline-block;
+	  margin-left: 25px;
+	  height: 40px;
+	  line-height: 40px;
+	  padding: 0 15px;
+	}
+	section.case-resume .graphic {
+	  border-radius: 12px;
+	  color: #c89462;
+	  font-weight: bold;
+	  background: #fcf7ed;
+	  display: inline-block;
+	  margin-left: 25px;
+	  height: 40px;
+	  line-height: 40px;
+	  padding: 0 15px;
+	  margin-top: 15px;
+	}
 
-/*  text-shadow: -1px 1px 0 white;*/
-}
-.section-resume .employment {
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-  background: #f9f0df;
-  display: inline-block;
-  margin-left: 25px;
-  height: 40px;
-  line-height: 40px;
-  padding: 0 15px;
-}
-.section-resume .graphic {
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-  background: #fcf7ed;
-  display: inline-block;
-  margin-left: 25px;
-  height: 40px;
-  line-height: 40px;
-  padding: 0 15px;
-  margin-top: 15px;
-}
+/* case-project */
 
-.section-project {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-
-  padding-bottom: 15px;
-}
-
-.section-project .title {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 0 25px;
-  padding-top: 15px;
-  color: #c89462;
-}
-.section-project .well {
-  height: 50px;
-  font-size: 20px;
-  color: #c89462;
-  font-weight: bold;
-  margin-left: 25px;
-  line-height: 50px;
-}
-
-.section-project .func, .section-project .project {
-  color: #c89462;
-  font-size: 15px;
-  margin: 0 25px;
-}
-.section-project .func span, .section-project .project span {
-  margin-left: 50px;
-  display: block;
-  line-height: 30px;
-}
-.section-project .func span div {
-  background: #f9f0df;
-  border-radius: 8px;
-  margin-bottom: 7px;
-  box-sizing: border-box;
-  padding: 5px 15px;
-}
-.section-project .func span div:last-child {
-  margin-bottom: 0;
-}
-.section-project .tools {
-  color: #c89462;
-  height: 40px;
-  line-height: 40px;
-  margin-left: 25px;
-  margin-top: 15px;
-}
-.section-project .tools span {
-  background: #f9f0df;
-  display: inline;
-  padding: 5px 15px;
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 8px;
-}
-.section-project .date {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
 hr {
   margin: 0;
   border: none;
   border-top: 2px solid #c89462;
 }
 
-
-.section-project .project span {
-  background: #f9f0df;
-  border-radius: 12px;
-  box-shadow: 0 0 0 1px #c89462;
-}
-.section-project .project span div {
-  box-sizing: border-box;
-  padding: 5px 15px;
-  box-shadow: 0 1px 0 0 #c89462;
-}
-.section-project .project span div:last-child {
-  box-shadow: none;
-}
-.section-project .project span div a {
+section.case-project {
+  width: 100%;
+  min-height: 300px;
+  border-radius: 30px;
   background: #fcf7ed;
-  padding: 5px 15px;
-  border-radius: 8px;
+  margin-top: 15px;
+
+  padding-bottom: 15px;
 }
 
-.section-project .project span div a {
-  background: #c89462;
-  padding: 5px 15px;
-  border-radius: 8px;
-  color: #fcf7ed;
-}
+	section.case-project .subtitle-type-1 {
+	  display: flex;
+	  justify-content: space-between;
+	  box-sizing: border-box;
+	  padding: 0 25px;
+	  padding-top: 15px;
+	  color: #c89462;
+	  padding: 15px 25px;
+	}
+		section.case-project .subtitle-type-2 {
+			padding-bottom: 0;
+		}
+	section.case-project .title {
+	  height: 50px;
+	  font-size: 20px;
+	  color: #c89462;
+	  font-weight: bold;
+	  margin-left: 25px;
+	  line-height: 50px;
+	}
 
-.section-schools {
+	section.case-project .func, section.case-project .project {
+	  color: #c89462;
+	  font-size: 15px;
+	  margin: 0 25px;
+	}
+		section.case-project .func span, section.case-project .project span {
+		  margin-left: 50px;
+		  display: block;
+		  line-height: 30px;
+		}
+			section.case-project .func span div {
+			  background: #f9f0df;
+			  border-radius: 8px;
+			  margin-bottom: 7px;
+			  box-sizing: border-box;
+			  padding: 5px 15px;
+			}
+			section.case-project .func span div:last-child {
+			  margin-bottom: 0;
+			}
+
+		section.case-project .tools {
+		  color: #c89462;
+		  height: 40px;
+		  line-height: 40px;
+		  margin-left: 25px;
+		  margin-top: 15px;
+		}
+			section.case-project .tools span {
+			  background: #f9f0df;
+			  display: inline;
+			  padding: 5px 15px;
+			  box-shadow: 0 0 0 1px #c89462;
+			  border-radius: 8px;
+			}
+
+
+			section.case-project .project span {
+			  background: #f9f0df;
+			  border-radius: 12px;
+			  box-shadow: 0 0 0 1px #c89462;
+			}
+				section.case-project .project span div {
+				  box-sizing: border-box;
+				  padding: 5px 15px;
+				  box-shadow: 0 1px 0 0 #c89462;
+				}
+				section.case-project .project span div:last-child {
+				  box-shadow: none;
+				}
+					section.case-project .project span div a {
+					  background: #fcf7ed;
+					  padding: 5px 15px;
+					  border-radius: 8px;
+					  background: #c89462;
+					  padding: 5px 15px;
+					  border-radius: 8px;
+					  color: #fcf7ed;
+					}
+
+
+
+/* case-schools */
+
+
+section.case-schools {
   width: 100%;
   min-height: 300px;
   border-radius: 30px;
@@ -357,38 +356,40 @@ hr {
   padding-bottom: 15px;
 }
 
-.section-schools .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-.desc {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
+	section.case-schools .subtitle-type-3 {
+	  box-sizing: border-box;
+	  padding: 15px 25px;
+	  color: #c89462;
+	}
+	section.case-schools .subtitle-type-1 {
+	  display: flex;
+	  justify-content: space-between;
+	  box-sizing: border-box;
+	  padding: 15px 25px;
+	  color: #c89462;
+	}
 
-.section-schools .college {
-  color: #c89462;
-  background: #f9f0df;
-  box-sizing: border-box;
-  padding: 5px 15px;
-  border-radius: 8px;
-  margin: 0 25px;
-}
-.section-schools .college b {
-  font-size: 20px;
-}
+	section.case-schools .college {
+	  color: #c89462;
+	  background: #f9f0df;
+	  box-sizing: border-box;
+	  padding: 5px 15px;
+	  border-radius: 8px;
+	  margin: 0 25px;
+	}
+		section.case-schools .college b {
+		  font-size: 20px;
+		}
 
 
-.section-schools .seperator {
+section.case-schools .seperator {
   border-top: 5px dotted #c89462;
   margin-top: 15px;
 }
 
-.section-skills {
+/* case-skills */
+
+section.case-skills {
   width: 100%;
   min-height: 300px;
   border-radius: 30px;
@@ -396,31 +397,35 @@ hr {
   margin-top: 15px;
   padding-bottom: 15px;
 }
-.section-skills .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
+	section.case-skills .subtitle-type-3 {
+	  box-sizing: border-box;
+	  padding: 15px 25px;
+	  color: #c89462;
+	}
 
-.section-skills .skills {
-  color: #c89462;
-  box-sizing: border-box;
-  border-radius: 8px;
-  margin: 0 25px;
-}
-.section-skills .skills span {
-  background: #f9f0df;
-  border-radius: 8px;
-  height: 40px;
-  line-height: 40px;
-  margin-bottom: 7px;
-  padding: 10px 25px;
-}
-.section-skills .seperator {
+	section.case-skills .skills {
+	  color: #c89462;
+	  box-sizing: border-box;
+	  border-radius: 8px;
+	  margin: 0 25px;
+	}
+		section.case-skills .skills span {
+		  background: #f9f0df;
+		  border-radius: 8px;
+		  height: 40px;
+		  line-height: 40px;
+		  margin-bottom: 7px;
+		  padding: 10px 25px;
+		}
+
+section.case-skills .seperator {
   border-top: 5px dotted #c89462;
   margin-top: 15px;
 }
-.section-about {
+
+/* case-about*/
+
+section.case-about {
   width: 100%;
   min-height: 300px;
   border-radius: 30px;
@@ -430,15 +435,15 @@ hr {
 
   margin-bottom: 15px;
 }
-.section-about .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-.section-about .about {
-  color: #c89462;
-  margin: 0 25px;
-}
+	section.case-about .subtitle-type-3 {
+	  box-sizing: border-box;
+	  padding: 15px 25px;
+	  color: #c89462;
+	}
+	section.case-about .about {
+	  color: #c89462;
+	  margin: 0 25px;
+	}
 </style>
 </head>
 <body>
@@ -453,25 +458,25 @@ hr {
 	</header>
 	<main>
 		<article>
-			<section>
+			<section class='case-profile'>
 				<div class='sidebar'>
-					<div class='widgets'>
+					<div class='photo'>
 						<div style='display: inline-block; vertical-align: top;'></div>
 						<img src='./IMG_4078.jpeg'>
 					</div>
 				</div>
-				<div class='section'>
-					<div class='section-name'>Илья Лисанти</div>
-					<div class='section-status'>Активно ищу работу!</div>
-					<div class='section-vacancy'>
-						<div class='section-profession'>
+				<div class='article'>
+					<div class='name'>Илья Лисанти</div>
+					<div class='status'>Активно ищу работу!</div>
+					<div class='data'>
+						<div>
 							<span>Возраст:</span><div class='separator'></div> 33 года
 						</div>
-						<div class='section-level'>
+						<div>
 							<span>Место жительства:</span><div class='separator'></div> РБ, Орша
 						</div>
 					</div>
-					<div class='section-contacts'>
+					<div class='contacts'>
 						<div>
 							<div class='email'><i class="fa-solid fa-envelope"></i><br>jordanbycom@gmail.com</div>
 						</div>
@@ -479,33 +484,33 @@ hr {
 							<div class='telegram'><i class="fa-brands fa-telegram"></i><br>j0001000</div>
 						</div>
 					</div>
-					<div class='section-vacancy'>
-						<div class='section-profession'>
+					<div class='vacancy'>
+						<div>
 							<span>Должность:</span><div class='separator'></div> Бухгалтер
 						</div>
-						<div class='section-level'>
+						<div>
 							<span>Уровень вакансий:</span><div class='separator'></div> junior, стажер
 						</div>
 					</div>
 				</div>
 			</section>
-			<section class='section-resume'>
+			<section class='case-resume'>
 				<div class='title'>Бухгалтер на первичную документацию</div>
 				<div class='profession'>Финансовый сектор > Бухгалтер на первичную документацию, Оператор ЭВМ</div>
 				<div class='employment'>Занятость: проектная работа, стажировка, полная занятость</div><br>
 				<div class='graphic'>График работы: удаленная работа, гибкий график, полный день</div>
 			</section>
-			<section class='section-project'>
-				<div class='date'>
-					<div class='date-l'>Опыт работы - 6 месяцев</div>
-					<div class='date-r'>Март 2026 - Август 2026 6 месяцев</div>
+			<section class='case-project'>
+				<div class='subtitle-type-1'>
+					<div>Опыт работы - 6 месяцев</div>
+					<div>Март 2026 - Август 2026 6 месяцев</div>
 				</div>
 				<hr>
-				<div class='title'>
-					<div class='title-l'><b>Образовательное учреждения:</b> Повышение квалификации, переквалификация<br><b>Финансовый сектор:</b> Бухгалтер</div>
-					<div class='title-r'><b>Skillbox</b><br>skillbox.ru</div>
+				<div class='subtitle-type-1 subtitle-type-2'>
+					<div><b>Образовательное учреждения:</b> Повышение квалификации, переквалификация<br><b>Финансовый сектор:</b> Бухгалтер</div>
+					<div><b>Skillbox</b><br>skillbox.ru</div>
 				</div>
-				<div class='well'>Проектная деятельность Бухгалтер</div>
+				<div class='title'>Проектная деятельность Бухгалтер</div>
 				<div class='func'><b>Функционал:</b><br><br>
 <span><div>• Формирование первичной бухгалтерской документации и составление проводок по типовым хозяйственным операциям.</div>
 <div>• Сверка с контрагентами: составление актов сверки, сопоставление начислений по документам с движениями по расчётному счёту, выведение сальдо. </div>
@@ -527,42 +532,42 @@ hr {
 <a href='#'><i class="fa-regular fa-file"></i> Финальная работа курса</a></div></span>
 				</div>
 			</section>
-			<section class='section-schools'>
-				<div class='title'>Образование</div>
+			<section class='case-schools'>
+				<div class='subtitle-type-3'>Образование</div>
 				<hr>
-				<div class='desc'>
-					<div class='desc-l'>Среднее специальное неоконченное</div>
-					<div class='desc-r'>2010-2013</div>
+				<div class='subtitle-type-1'>
+					<div>Среднее специальное неоконченное</div>
+					<div>2010-2013</div>
 				</div>
 				<div class='college'><b>Оршанский государственный механико-экономический колледж, Орша</b><br>
 				Экономическое отделение, Бухгалтер</div>
 
 				<div class='seperator'></div>
-				<div class='title'>Повышение квалификации, курсы</div>
+				<div class='subtitle-type-3'>Повышение квалификации, курсы</div>
 				<hr>
-				<div class='title'>Июнь 2018 - Июль 2018 1 месяц</div>
+				<div class='subtitle-type-3'>Июнь 2018 - Июль 2018 1 месяц</div>
 				<div class='college'><b>Education center «Leader», Орша</b><br>
 				1С: Предприятие</div>
 				<div class='seperator'></div>
-				<div class='title'>Повышение квалификации, курсы</div>
+				<div class='subtitle-type-3'>Повышение квалификации, курсы</div>
 				<hr>
-				<div class='title'>Март 2026 - Август 2026 6 месяцев</div>
+				<div class='subtitle-type-3'>Март 2026 - Август 2026 6 месяцев</div>
 				<div class='college'><b>SKILLBOX</b><br>
 				SKILLBOX, Профессия Бухгалтер</div>
 			</section>
-			<section class='section-skills'>
-				<div class='title'>Ключевые навыки</div>
+			<section class='case-skills'>
+				<div class='subtitle-type-3'>Ключевые навыки</div>
 				<hr>
-				<div class='title'>Навыки</div>
+				<div class='subtitle-type-3'>Навыки</div>
 				<div class='skills'><span>Формирование первичной бухгалтерской документации;</span> <span>Ведение бухучета и финансовых операций;</span> <span>Создание бухгалтерской и налоговой отчетностей;</span> <span>Расчет заработной платы и налогов;</span> <span>Взаимодействие с фондами, налоговыми и контрагентами;</span> <span>Владение 1С на продвинутом уровне;</span> <span>Проведение инвентаризации;</span> <span>Прохождение налоговых проверок;</span> <span>Проведение кассовых операций;</span> <span>Учет основных средств и нематериальных активов, товаров и торговых операций;</span> <span>Знание бухгалтерского и налогового законодательств;</span> <span>Составление бухгалтерских проводок</span></div>
 				<div class='seperator'></div>
-				<div class='title'>Дополнительные навыки</div>
+				<div class='subtitle-type-3'>Дополнительные навыки</div>
 				<div class='skills'><span>JavaScript</span>, <span>HTML</span>, <span>CSS</span></div>
 			</section>
-			<section class='section-about'>
-				<div class='title'>Дополнительная информация</div>
+			<section class='case-about'>
+				<div class='subtitle-type-3'>Дополнительная информация</div>
 				<hr>
-				<div class='title'>Обо мне</div>
+				<div class='subtitle-type-3'>Обо мне</div>
 				<div class='about'><b>Студент полугодового курса Бухгалтер</b><br>
 На данный момент курс пройден полностью: защитил три финальные проектные работы — по основам бухгалтерского учёта, по налогам и налогообложению и по работе в 1С:Бухгалтерия 8. Все работы выполнял самостоятельно, без опоры на разобранные в курсе примеры.  
 <br><br>
