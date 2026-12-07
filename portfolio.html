@@ -48,478 +48,125 @@ header {
   display: flex;
   gap: 25px;
 }
+	.header-logo {
+	  flex: 2;
+	  font-size: 25px;
+	  font-weight: bold;
+	  color: #c89462;
+	  line-height: 50px;
+	  text-align: center;
+	}
+	header ul {
+	  flex: 5;
+	  display: flex;
+	  align-items: center;
+	}
+		header ul li {
+		  margin-right: 15px;
+		  font-weight: bold;
+		  color: #c89462;
+		  padding: 5px 15px;
+		  border-radius: 8px;
+		  background: #f9f0df;
+		}
 
-.header-logo {
-  flex: 2;
-  font-size: 25px;
-  font-weight: bold;
-  color: #c89462;
-  line-height: 50px;
-  text-align: center;
-}
-header ul {
-  flex: 5;
-  display: flex;
-  align-items: center;
-}
-header ul li {
-  margin-right: 15px;
-  font-weight: bold;
-  color: #c89462;
-  padding: 5px 15px;
-  border-radius: 8px;
-  background: #f9f0df;
-}
 main {
   max-width: 1120px;
   margin: 0 auto;
   padding-bottom: 15px;
 }
-
-/*
-section:nth-child(1) {
-  display: flex;
-  gap: 25px;
-  margin-top: 15px;
-}
-.sidebar {
-  flex: 2;
-  height: 300px;
-
-}
-.section {
-  flex: 5;
-  background: white;
-  border-radius: 30px;
-
-  background: #fcf7ed;
-}
-.widgets {
-  width: 100%;
-  height: 300px;
-  background: #f6e6cf;
-  border-radius: 30px;
-  box-shadow: 0 0 0 1px #c89462;
-
-  display: flex;
-  align-items: center;
-}
-.widgets img {
-  margin: 0 auto;
-  display: block;
-  height: calc(100% - 30px);
-  border-radius: 12px;
-}
-
-
-.section-name {
-  color: #c89462;
-  font-size: 25px;
-  font-weight: bold;
-  margin-left: 25px;
-  height: 50px;
-  line-height: 50px;
-}
-.section-contacts {
-  background: #f6e6cf;
-  width: calc(100% - 30px);
-  height: 75px;
-  border-radius: 12px;
-  margin: 0 auto;
-}
-
-
-.section-vacancy {
-  display: flex;
-  gap: 15px;
-  width: calc(100% - 30px);
-  margin: 0 auto;
-}
-.section-vacancy > div {
-  flex: 1;
-  height: 50px;
-  margin-top: 15px;
-  margin-bottom: 15px;
-  line-height: 50px;
-  padding-left: 15px;
-  box-sizing: border-box;
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-
-  background: #f9f0df;
-}
-.section-vacancy span {
-  width: calc(50% - 15px);
-  display: inline-block;
-}
-.separator {
-  display: inline;
-  margin-right: 15px;
-  border-right: 1px solid #c89462;
-  padding: 7px 0;
-}
-
-
-
-.section-contacts {
-  display: flex;
-/*  justify-content: space-around;*/
-  align-items: center;
-
-  box-sizing: border-box;
-  padding: 0 15px;
-  gap: 15px;
-}
-.section-contacts > div {
-  text-align: center;
-  color: #c89462;
-  font-weight: bold;
-  flex: 1;
-
-  height: calc(100% - 20px);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 12px;
-  background: white;
-  background: #f9f0df;
-}
-.section-contacts > div > div > i {
-  font-size: 20px !important;
-}
-.section-status {
-/*  margin-bottom: 15px;*/
-  margin-left: 25px;
-  font-style: italic;
-  color: #c89462;
-  font-weight: bold;
-}
-
-
-.section-resume {
-  width: 100%;
-  height: 300px;
-  background: #f6e6cf;
-  border-radius: 30px;
-  box-shadow: 0 0 0 1px #c89462;
-  margin-top: 15px;
-}
-.section-resume .title {
-  height: 50px;
-  font-size: 20px;
-  color: #c89462;
-  font-weight: bold;
-  margin-left: 25px;
-  line-height: 50px;
-}
-.section-resume .profession {
-  color: #cfa274;
-  font-weight: bold;
-  margin-left: 25px;
-  margin-bottom: 15px;
-
-/*  text-shadow: -1px 1px 0 white;*/
-}
-.section-resume .employment {
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-  background: #f9f0df;
-  display: inline-block;
-  margin-left: 25px;
-  height: 40px;
-  line-height: 40px;
-  padding: 0 15px;
-}
-.section-resume .graphic {
-  border-radius: 12px;
-  color: #c89462;
-  font-weight: bold;
-  background: #fcf7ed;
-  display: inline-block;
-  margin-left: 25px;
-  height: 40px;
-  line-height: 40px;
-  padding: 0 15px;
-  margin-top: 15px;
-}
-
-.section-project {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-
-  padding-bottom: 15px;
-}
-
-.section-project .title {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 0 25px;
-  padding-top: 15px;
-  color: #c89462;
-}
-.section-project .well {
-  height: 50px;
-  font-size: 20px;
-  color: #c89462;
-  font-weight: bold;
-  margin-left: 25px;
-  line-height: 50px;
-}
-
-.section-project .func, .section-project .project {
-  color: #c89462;
-  font-size: 15px;
-  margin: 0 25px;
-}
-.section-project .func span, .section-project .project span {
-  margin-left: 50px;
-  display: block;
-  line-height: 30px;
-}
-.section-project .func span div {
-  background: #f9f0df;
-  border-radius: 8px;
-  margin-bottom: 7px;
-  box-sizing: border-box;
-  padding: 5px 15px;
-}
-.section-project .func span div:last-child {
-  margin-bottom: 0;
-}
-.section-project .tools {
-  color: #c89462;
-  height: 40px;
-  line-height: 40px;
-  margin-left: 25px;
-  margin-top: 15px;
-}
-.section-project .tools span {
-  background: #f9f0df;
-  display: inline;
-  padding: 5px 15px;
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 8px;
-}
-.section-project .date {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-
-
-
-.section-project .project span {
-  background: #f9f0df;
-  border-radius: 12px;
-  box-shadow: 0 0 0 1px #c89462;
-}
-.section-project .project span div {
-  box-sizing: border-box;
-  padding: 5px 15px;
-  box-shadow: 0 1px 0 0 #c89462;
-}
-.section-project .project span div:last-child {
-  box-shadow: none;
-}
-.section-project .project span div a {
-  background: #fcf7ed;
-  padding: 5px 15px;
-  border-radius: 8px;
-}
-
-.section-project .project span div a {
-  background: #c89462;
-  padding: 5px 15px;
-  border-radius: 8px;
-  color: #fcf7ed;
-}
-
-.section-schools {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-  padding-bottom: 15px;
-}
-
-.section-schools .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-.desc {
-  display: flex;
-  justify-content: space-between;
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-
-.section-schools .college {
-  color: #c89462;
-  background: #f9f0df;
-  box-sizing: border-box;
-  padding: 5px 15px;
-  border-radius: 8px;
-  margin: 0 25px;
-}
-.section-schools .college b {
-  font-size: 20px;
-}
-
-
-.section-schools .seperator {
-  border-top: 5px dotted #c89462;
-  margin-top: 15px;
-}
-
-.section-skills {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-  padding-bottom: 15px;
-}
-.section-skills .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-
-.section-skills .skills {
-  color: #c89462;
-  box-sizing: border-box;
-  border-radius: 8px;
-  margin: 0 25px;
-}
-.section-skills .skills span {
-  background: #f9f0df;
-  border-radius: 8px;
-  height: 40px;
-  line-height: 40px;
-  margin-bottom: 7px;
-  padding: 10px 25px;
-}
-.section-skills .seperator {
-  border-top: 5px dotted #c89462;
-  margin-top: 15px;
-}
-.section-about {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-  padding-bottom: 15px;
-
-  margin-bottom: 15px;
-}
-.section-about .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-.section-about .about {
-  color: #c89462;
-  margin: 0 25px;
-}
-*/
 </style>
 
+
 <style>
-section {
-  width: 100%;
-  min-height: 300px;
-  border-radius: 30px;
-  background: #fcf7ed;
-  margin-top: 15px;
-  padding-bottom: 15px;
-}
-section .title {
-  box-sizing: border-box;
-  padding: 15px 25px;
-  color: #c89462;
-}
-hr {
+section.case hr {
   margin: 0;
   border: none;
   border-top: 2px solid #c89462;
 }
 
+section.case {
+  width: 100%;
+  min-height: 300px;
+  border-radius: 30px;
+  background: #fcf7ed;
+  margin-top: 15px;
+  padding-bottom: 15px;
+}
+section.case .subtitle {
+  box-sizing: border-box;
+  padding: 15px 25px;
+  color: #c89462;
+}
 
-.name {
+section.case .case-type-1, section.case .case-type-2, section.case .case-type-3, section.case .case-type-4 {
   margin: 0 25px;
-
   margin-bottom: 15px;
 }
-.name > b {
-  background: #f6e6cf;
-  height: 40px;
-  display: inline-block;
-  line-height: 40px;
-  padding: 0 25px;
-  border-radius: 8px;
-  color: #c89462;
-  box-shadow: 0 0 0 1px #c89462;
-}
-.name > span {
-  background: #f9f0df;
-  color: #c89462;
-  padding: 15px 25px;
-  display: block;
-  border-radius: 8px;
-  margin-top: 15px;
-  line-height: 30px;
-}
-.name > span > div {
-  padding: 15px 25px;
-  box-shadow: 0 1px 0 0 #c89462;
-}
-.name > span > div:last-child {
-  box-shadow: none;
-}
+	section.case .case-type-1 > b, section.case .case-type-2 > b, section.case .case-type-3 > b, section.case .case-type-4 > b {
+	  background: #f6e6cf;
+	  height: 40px;
+	  display: inline-block;
+	  line-height: 40px;
+	  padding: 0 25px;
+	  border-radius: 8px;
+	  color: #c89462;
+	  box-shadow: 0 0 0 1px #c89462;
+	}
+	section.case .case-type-1 > span {
+	  background: #f9f0df;
+	  color: #c89462;
+	  padding: 15px 25px;
+	  display: block;
+	  border-radius: 8px;
+	  margin-top: 15px;
+	  line-height: 30px;
+	}
 
-section .files {
-  color: #c89462;
+	section.case .case-type-2 > span {
+	  background: #f9f0df;
+	  color: #c89462;
+	  display: block;
+	  border-radius: 8px;
+	  margin-top: 15px;
+	  line-height: 30px;
+	  margin-left: 50px;
+	  box-shadow: 0 0 0 1px #c89462;
+	}
+		section.case .case-type-2 > span > div {
+		  padding: 15px 25px;
+		  box-shadow: 0 1px 0 0 #c89462;
+		}
+		section.case .case-type-2 > span > div:last-child {
+		  box-shadow: none;
+		}
 
-  margin-top: 15px;
-}
-section .files span {
-  background: #f9f0df;
-  display: inline;
-  padding: 5px 15px;
-  box-shadow: 0 0 0 1px #c89462;
-  border-radius: 8px;
+	section.case .case-type-3 > span {
+	  background: #f9f0df;
+	  color: #c89462;
+	  padding: 15px 25px;
+	  display: block;
+	  border-radius: 8px;
+	  line-height: 30px;
 
-  display: inline-block;
-  background: #c89462;
-  color: #fcf7ed;
-}
+	  margin-left: 50px;
+	  margin-top: 7px;
+	}
+	section.case .case-type-3 > span:nth-child(3) {
+	  margin-top: 15px;
+	}
 
-.files > b {
-  background: #f6e6cf;
-  height: 40px;
-  display: inline-block;
-  line-height: 40px;
-  padding: 0 25px;
-  border-radius: 8px;
-  color: #c89462;
-  box-shadow: 0 0 0 1px #c89462;
+	section.case .case-type-4 > span {
+	  margin-top: 15px;
+	  padding: 5px 15px;
+	  box-shadow: 0 0 0 1px #c89462;
+	  border-radius: 8px;
+	  display: inline-block;
+	  background: #c89462;
+	  color: #fcf7ed;
+	}
 
-  margin-bottom: 15px;
-}
+
 </style>
 </head>
 <body>
@@ -534,27 +181,27 @@ section .files span {
 	</header>
 	<main>
 		<article>
-			<section>
-				<div class='title'>Мои работы:</div>
+			<section class='case'>
+				<div class='subtitle'>Мои работы:</div>
 				<hr>
-				<div class='title'>Кейс 1</div>
-				<div class='name'><b>Название:</b><br>
+				<div class='subtitle'>Кейс 1</div>
+				<div class='title case-type-1'><b>Название:</b><br>
 <span>Постановка бухучёта и подготовка отчётности кофейной компании</span>
 				</div>
-				<div class='name'><b>Краткое описание:</b><br>
+				<div class='description case-type-1'><b>Краткое описание:</b><br>
 <span>ООО «Кофе и молоко» — небольшая компания на УСН «Доходы», оказывающая услуги кофейного кейтеринга: абонентское обслуживание постоянных клиентов и кейтеринг на разовые мероприятия. Требовалось навести порядок в учёте за 2020 год: свериться с контрагентами, посчитать остатки запасов, отразить все операции и собрать бухгалтерскую отчётность.
 </span>
 				</div>
-				<div class='name'><b>Задача:</b><br>
+				<div class='task case-type-1'><b>Задача:</b><br>
 <span>Провести сверку расчётов с контрагентами на 31.08.2020, определить количественные остатки запасов на конец года, отразить все хозяйственные операции года проводками, сформировать оборотно-сальдовую ведомость и составить бухгалтерскую отчётность по упрощённым формам (ФСБУ 4/2023).</span>
 				</div>
-				<div class='name'><b>Что сделал:</b><br>
+				<div class='done case-type-2'><b>Что сделал:</b><br>
 <span style='margin-left: 50px;box-shadow: 0 0 0 1px #c89462;padding: 0;'><div><b>1.Сверка расчётов с контрагентами.</b> Составил три акта сверки за период 01.01–31.08.2020: соотнес начисления по актам оказанных услуг и товарным накладным с движениями по расчётному счёту, вывел конечные сальдо по каждому контрагенту.</div>
 <div><b>2. Количественный учёт запасов.</b> Построил движение прихода и расхода по кофе и молоку: учёл входящие остатки, поставки кофе и молока за год и нормы расхода по месяцам, включая повышенный расход на мероприятия.</div>
 <div><b>3. Проводки и оборотно-сальдовая ведомость.</b> Отразил все хозяйственные операции года: выручку от кейтеринга (абонентское обслуживание двух постоянных клиентов и разовые мероприятия), списание материалов, зарплату и страховые взносы, амортизацию кофемашины, размещение депозита и проценты по нему, расчёты с поставщиками, а также налоговый учёт по УСН «Доходы» — с начислением и уплатой налога в течение года и по итогам года.</div>
 <div><b>4. Бухгалтерская отчётность.</b> Составил бухгалтерский баланс и отчёт о финансовых результатах по упрощённым формам в соответствии с ФСБУ 4/2023.</div></span>
 				</div>
-<div class='name'><b>Результат:</b><br>
+				<div class='result case-type-3'><b>Результат:</b><br>
 <span style='margin-left: 50px;'>По итогам сверки: дебиторская задолженность ООО «Офис» и ООО «Выставка», кредиторская задолженность перед ИП Молочник В. К. — все сальдо выведены и подтверждены.
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Остатки запасов на складе на 31.12.2020 определены в количественном и стоимостном выражении (кофе и молоко).
@@ -562,32 +209,32 @@ section .files span {
 <span style='margin-left: 50px;margin-top: 7px;'>Собрана оборотно-сальдовая ведомость: итоговое сальдо сходится по дебету и кредиту, все операции года отражены корректно. 
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Сформирована отчётность: баланс и отчёт о финансовых результатах, показатели согласуются между собой. 
-</span>
-<div class="files"><b>Посмотреть текст:</b><br> <span><a href='https://docs.google.com/document/d/1uHu5EWBYlSvMwRBuWD5RY1JIuCLx7wGVIoxs9VWXdds/edit?usp=drive_link' target="_blank"><i class="fa-regular fa-file"></i> #Skillbox Финальная работа - Задание 1.docx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1qAy1c_oUZBqOrSDDyABhqDKL9JcvgzE1mfr62UhEPMM/edit?usp=drive_link' target="_blank"><i class="fa-regular fa-file"></i> #Skillbox Финальная работа - Задание 3.xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/147sgthZmbuMl4pbSqWxSLq9mjNRq7UNc/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> upr-balans.xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1u5iAArhR7LgZJjpjHguOf_AMUM08aede/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> forma2.xlsx</a></span>.</div>
-				</div>
+</span></div>
+<div class="files case-type-4"><b>Посмотреть текст:</b><br> <span><a href='https://docs.google.com/document/d/1uHu5EWBYlSvMwRBuWD5RY1JIuCLx7wGVIoxs9VWXdds/edit?usp=drive_link' target="_blank"><i class="fa-regular fa-file"></i> #Skillbox Финальная работа - Задание 1.docx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1qAy1c_oUZBqOrSDDyABhqDKL9JcvgzE1mfr62UhEPMM/edit?usp=drive_link' target="_blank"><i class="fa-regular fa-file"></i> #Skillbox Финальная работа - Задание 3.xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/147sgthZmbuMl4pbSqWxSLq9mjNRq7UNc/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> upr-balans.xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1u5iAArhR7LgZJjpjHguOf_AMUM08aede/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> forma2.xlsx</a></span>.</div>
+
 			</section>
 
-			<section>
-				<div class='title'>Мои работы:</div>
+			<section class='case'>
+				<div class='subtitle'>Мои работы:</div>
 				<hr>
-				<div class='title'>Кейс 2</div>
-				<div class='name'><b>Название:</b><br>
+				<div class='subtitle'>Кейс 2</div>
+				<div class='title case-type-1'><b>Название:</b><br>
 <span>Налоговый учёт и отчётность по УСН для ООО «Альфа»</span>
 				</div>
-				<div class='name'><b>Краткое описание:</b><br>
+				<div class='description case-type-1'><b>Краткое описание:</b><br>
 <span>ООО «Альфа» применяет упрощённую систему налогообложения «Доходы минус расходы». За год компания получила доходы от трёх контрагентов: аванс от ООО «ЛИК» и выручка от ООО «ИЖ» и ООО «Восток», при этом часть расходов в исходных данных нельзя отнести к налоговой базе. Нужно было провести все операции через налоговый учёт и сдать отчётность. 
 </span>
 				</div>
-				<div class='name'><b>Задача:</b><br>
+				<div class='task case-type-1'><b>Задача:</b><br>
 <span>Заполнить книгу учёта доходов и расходов за год, рассчитать зарплату, НДФЛ и страховые взносы сотрудников за июль и август, исчислить налог по УСН с проверкой минимального налога и заполнить декларацию по УСН.</span>
 				</div>
-				<div class='name'><b>Что сделал:</b><br>
+				<div class='done case-type-2'><b>Что сделал:</b><br>
 <span style='margin-left: 50px;box-shadow: 0 0 0 1px #c89462;padding: 0;'><div><b>1. Ведение КУДиР.</b> Зарегистрировал операции за III–IV кварталы: доходы (аванс от ООО «ЛИК», выручка от ООО «ИЖ» и ООО «Восток») и расходы. Корректно разобрал пограничные случаи: аванс признал доходом на дату получения по кассовому методу без дублирования при отгрузке, штраф ГИБДД за личный автомобиль директора исключил из расходов как не связанный с деятельностью компании, перечисленный авансовый платёж по УСН в расходы не включил — это налог, а не расход.</div>
 <div><b>2. Расчёт заработной платы, НДФЛ и страховых взносов.</b> Начислил зарплату за июль и август, рассчитал НДФЛ по ставке 13% и страховые взносы по совокупному тарифу с учётом взносов на травматизм. Аванс и вторую часть зарплаты распределил по рабочим дням первой и второй половины месяца по производственному календарю, удержания по НДФЛ разбил по датам фактической выплаты. </div>
 <div><b>3. Расчёт налога УСН.</b> Определил налоговую базу за год как разницу между доходами и расходами, исчислил авансовый платёж за III квартал и налог за год. Проверил условие о минимальном налоге (1% от доходов): исчисленный налог его превышает, поэтому минимальный налог не применяется. </div>
 <div><b>4. Заполнение декларации по УСН.</b> Оформил титульный лист, раздел 2.2 (доходы, расходы, налоговая база и исчисленный налог нарастающим итогом) и раздел 1.2 (суммы к уплате по срокам: авансовый платёж за отчётный период и доплата по итогам года). </div></span>
 				</div>
-<div class='name'><b>Результат:</b><br>
+<div class='result case-type-3'><b>Результат:</b><br>
 <span style='margin-left: 50px;'>Книга учёта доходов и расходов заполнена полностью: все операции за III–IV кварталы зарегистрированы, некорректные для налоговой базы суммы из неё исключены.
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Зарплата, НДФЛ и страховые взносы за два месяца рассчитаны и корректно разбиты по датам выплаты.
@@ -595,33 +242,33 @@ section .files span {
 <span style='margin-left: 50px;margin-top: 7px;'>Налог по УСН исчислен с проверкой минимального налога; авансовый платёж и итоговая доплата определены.  
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Декларация по УСН заполнена и готова к сдаче в установленные сроки.  
-</span>
-<div class="files"><b>Посмотреть текст:</b><br> <span><a href='https://docs.google.com/spreadsheets/d/1cxezcDRHWesPdJNihMs1qYZOrsUw_LYt/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true'><i class="fa-regular fa-file" target="_blank"></i> Итоговая работа ООО Альфа_форма (1).xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1TCp0no_03CfMgs700GZg2wFQV-GRdWAP/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> УСН_декларация_2025 (1).xlsx</a></span>.</div>
-				</div>
+</span></div>
+<div class="files case-type-4"><b>Посмотреть текст:</b><br> <span><a href='https://docs.google.com/spreadsheets/d/1cxezcDRHWesPdJNihMs1qYZOrsUw_LYt/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true'><i class="fa-regular fa-file" target="_blank"></i> Итоговая работа ООО Альфа_форма (1).xlsx</a></span>, <span><a href='https://docs.google.com/spreadsheets/d/1TCp0no_03CfMgs700GZg2wFQV-GRdWAP/edit?usp=drive_link&ouid=112485173944205708355&rtpof=true&sd=true' target="_blank"><i class="fa-regular fa-file"></i> УСН_декларация_2025 (1).xlsx</a></span>.</div>
+				
 			</section>
 
-			<section>
-				<div class='title'>Мои работы:</div>
+			<section class='case'>
+				<div class='subtitle'>Мои работы:</div>
 				<hr>
-				<div class='title'>Кейс 3</div>
-				<div class='name'><b>Название:</b><br>
+				<div class='subtitle'>Кейс 3</div>
+				<div class='title case-type-1'><b>Название:</b><br>
 <span>Ведение учёта с нуля в 1С:Бухгалтерия 8 — от настройки организации до отчётности за квартал</span>
 				</div>
-				<div class='name'><b>Краткое описание:</b><br>
+				<div class='description case-type-1'><b>Краткое описание:</b><br>
 <span>ООО «Весна» — мебельное производство с розничным магазином, зарегистрировано 01.02.2025. Компания работает на общей системе налогообложения: производит мебель, торгует импортными товарами и ведёт экспортные поставки. Учёт вёл с нуля в 1С:Бухгалтерия 8 — от создания организации до сдачи отчётности за первый квартал.  
 </span>
 				</div>
-				<div class='name'><b>Задача:</b><br>
+				<div class='task case-type-1'><b>Задача:</b><br>
 <span>Создать организацию в программе, настроить учётную политику и параметры налогов, заполнить справочники, отразить все хозяйственные операции за февраль–март, провести регламентные процедуры закрытия месяца и сформировать отчётность за первый квартал. </span>
 				</div>
-				<div class='name'><b>Что сделал:</b><br>
+				<div class='done case-type-2'><b>Что сделал:</b><br>
 <span style='margin-left: 50px;box-shadow: 0 0 0 1px #c89462;padding: 0;'><div><b>1. Настройка организации и учётной политики.</b> Создал юридическое лицо с полными реквизитами и данными об ИФНС, СФР и статистике, открыл расчётный счёт и валютный счёт в евро под внешнеторговый контракт. Настроил учётную политику: общая система налогообложения, оценка МПЗ по средней, учёт затрат на счетах 20, 26 и 44, использование счёта 57 «Переводы в пути», резервы по сомнительным долгам, учёт налога на прибыль без применения ПБУ 18/02, ставки налога на прибыль и взносов на травматизм. Установил лимит остатка кассы с даты регистрации.</div>
 <div><b>2. Справочники.</b> Заполнил справочники подразделений, номенклатуры (материалы, товары, продукция с привязкой к счетам учёта), контрагентов — включая итальянского поставщика, — сотрудников с окладами, вычетами и способами отражения зарплаты по подразделениям, а также учредителей.</div>
 <div><b>3. Хозяйственные операции.</b> Отразил более 50 документов за два месяца.</div>
 <div><b>4. Регламентные процедуры и контроль.</b> Закрыл месяцы февраль и март, проверил ОСВ на отсутствие отрицательных остатков, провёл «Поиск и удаление дублей» за квартал (убрал дубль номенклатуры, корректно сохранив разные инспекции как самостоятельные записи), проанализировал ОСВ по счёту 57 с закрытием субсчетов эквайринга, запустил экспресс-проверку ведения учёта.</div>
 <div><b>5. Отчётность за первый квартал.</b> Сформировал декларации по НДС (с выделением экспортных операций по ставке 0%) и по налогу на прибыль, а также упрощённую бухгалтерскую отчётность — баланс и отчёт о финансовых результатах.</div></span>
 				</div>
-<div class='name'><b>Результат:</b><br>
+<div class='result case-type-3'><b>Результат:</b><br>
 <span style='margin-left: 50px;'>Организация настроена и готова к ведению учёта: реквизиты, учётная политика, справочники и налоговые параметры заполнены корректно.
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Все хозяйственные операции за два месяца отражены в программе — более 50 документов, включая нетиповые кейсы: валютный контроль, импорт с таможенным оформлением и экспорт с подтверждением ставки 0%.
@@ -629,9 +276,9 @@ section .files span {
 <span style='margin-left: 50px;margin-top: 7px;'>Месяцы закрыты без ошибок, ОСВ не содержит отрицательных остатков, дубли справочников выявлены и удалены.  
 </span>
 <span style='margin-left: 50px;margin-top: 7px;'>Отчётность за первый квартал сформирована и готова к отправке.  
-</span>
-<div class="files"><b>Посмотреть текст:</b><br> <span><a href='https://jordancomm.github.io/Skillbox/' target="_blank"><i class="fa-regular fa-file"></i> Финальная работа курса</a></span>.</div>
-				</div>
+</span></div>
+<div class="files case-type-4"><b>Посмотреть текст:</b><br> <span><a href='https://jordancomm.github.io/Skillbox/' target="_blank"><i class="fa-regular fa-file"></i> Финальная работа курса</a></span>.</div>
+				
 			</section>
 		</article>
 	</main>
